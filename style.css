@@ -1,0 +1,160 @@
+body {
+    
+    font-family: "Winky Sans", sans-serif;
+    background-color: #d8c8a8;
+    color: #3a3228;
+    max-width: 60em;
+    margin: 35px auto;
+    padding: 0 20px;
+    line-height: 1.5em;
+}
+
+nav {
+    font-family: "Marko One", serif;
+    background-color: #efe3c8;
+    border-top: 2px solid #8b6f47;
+    border-bottom: 2px solid #8b6f47;
+    padding: 15px 10px;
+    font-size: 1.2em;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: #6b3f1d;
+    padding: 12px 25px;
+    text-align: center;
+}
+
+nav a:hover {
+    color: #3f5f3f;
+    background-color: #f6edd8;
+    border-top: 1px dotted #8b6f47;
+    border-bottom: 1px dotted #8b6f47;
+}
+
+nav a:active {
+    color: #8b0000;
+    background-color: #fff8e7;
+}
+
+.link-current-page {
+    background-color: #8b6f47;
+    color: #f7f0df;
+    border-top: dotted 1px #3b2f2f;
+    border-bottom: dotted 1px #3b2f2f;
+    padding: 10px 20px;
+    font-weight: 700;
+}
+
+img {
+    width: 40%;
+    border: solid 4px #8b6f47;
+    float: left;
+    margin: 0 15px 12px 0;
+    filter: sepia(25%);
+}
+
+.clearfix {
+    clear: both;
+}
+
+h1 {
+    text-align: center;
+    font-family: Cinzel, serif;
+    font-size: 4em;
+    color: #3b2f2f;
+       line-height: 1.1;
+}
+
+h2 {
+    font-size: 2.5em;
+    font-family: Cinzel, sans-serif;
+    color: #5a4632;
+    padding: 0;
+    margin-top: 40px;
+    line-height: 1.1;
+}
+
+
+
+.header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: #8b6f47;
+}
+
+.header-divider::before,
+.header-divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #8b6f47;
+}
+
+.header-divider span {
+    padding: 1em 0.5em;
+    font-size: 0.8em;
+    color: #8b6f47;
+}
+
+
+section {
+    margin: 10px auto;
+    max-width: 50em;
+    border: 3px double #8b6f47;
+    padding: 5% 10% 2%;
+    background-color: #f7f0df;
+    box-shadow: 6px 8px 25px rgba(91, 66, 38, 0.35);
+}
+
+
+section p:first-of-type::first-letter {
+    font-size: 3em;
+    font-weight: bold;
+    font-family: "Winky Sans", serif;
+    color: #5a4632;
+    float: left;
+    line-height: 0.9;
+    padding-right: 8px;
+}
+
+section p {
+    font-size: 0.95em;
+    line-height: 1.5em;
+    text-align: left;
+}
+
+.centered {
+    text-align: center;
+    font-size: larger;
+}
+
+.bottom-nav {
+    margin: 33px auto;
+}
+
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #8b6f47;
+    text-align: center;
+    font-size: 0.8em;
+    color: #7a6a56;
+}
